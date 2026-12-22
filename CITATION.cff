@@ -32,8 +32,12 @@ preferred-citation:
     - family-names: "Vince"
       given-names: "Andrei"
       affiliation: "University of North Carolina at Charlotte"
-  collection-title: "AIMLSystems 2026"
+  collection-title: "2026 6th International Conference on AI-ML-Systems (AIMLSystems)"
   conference:
     name: "AIMLSystems 2026"
   year: 2026
-  notes: "Accepted for the archival proceedings. The IEEE Xplore DOI will be added when the record is published."
+  start: 1
+  end: 7
+  publisher:
+    name: "IEEE"
+  doi: "10.1109/AIMLSystems71457.2026.11827110"

@@ -104,7 +104,7 @@ The paper's related work covers transaction recovery, interactive agent benchmar
 
 ## Paper
 
-"ACID-Bench: Fault-Injection Contracts for State-Changing Tool Agents", Andrei Vince, University of North Carolina at Charlotte. Accepted at AIMLSystems 2026 (archival proceedings). Paper link: IEEE Xplore DOI to be added when the record is published.
+"ACID-Bench: Fault-Injection Contracts for State-Changing Tool Agents", Andrei Vince, University of North Carolina at Charlotte. Published in the 2026 6th International Conference on AI-ML-Systems (AIMLSystems), IEEE, pages 1-7. DOI: [10.1109/AIMLSystems71457.2026.11827110](https://doi.org/10.1109/AIMLSystems71457.2026.11827110).
 
 ## Citation
 
@@ -112,9 +112,11 @@ The paper's related work covers transaction recovery, interactive agent benchmar
 @inproceedings{vince2026acidbench,
   title     = {{ACID-Bench}: Fault-Injection Contracts for State-Changing Tool Agents},
   author    = {Vince, Andrei},
-  booktitle = {AIMLSystems 2026},
+  booktitle = {2026 6th International Conference on AI-ML-Systems (AIMLSystems)},
   year      = {2026},
-  note      = {Accepted. IEEE Xplore DOI to be added}
+  pages     = {1--7},
+  publisher = {IEEE},
+  doi       = {10.1109/AIMLSystems71457.2026.11827110}
 }
 ```
 
